@@ -1,0 +1,26 @@
+# --- Images (ne pas publier) ---
+smd_resistors/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.tiff
+*.gif
+
+# --- Environnement Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Éditeur / système ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
